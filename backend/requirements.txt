@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+requests
+pandas
+python-dotenv
+python-multipart
+countrystatecity-countries
+openpyxl

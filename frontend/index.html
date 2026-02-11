@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Lead Gen - Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <div class="container">
+        <div class="glass-card" style="max-width: 800px; margin: 4rem auto;">
+            <h2 class="mb-4" style="font-size: 1.5rem; font-weight: 700;">New Search</h2>
+
+            <form id="search-form">
+                <div class="row" style="display: flex; gap: 1rem;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>Target Type</label>
+                        <select id="place_type">
+                            <option value="restaurant">Restaurant</option>
+                            <option value="hotel">Hotel</option>
+                            <option value="gym">Gym</option>
+                            <option value="dentist">Dentist</option>
+                            <option value="accounting">Accounting</option>
+                            <option value="airport">Airport</option>
+                            <option value="amusement_park">Amusement Park</option>
+                            <option value="aquarium">Aquarium</option>
+                            <option value="art_gallery">Art Gallery</option>
+                            <option value="atm">ATM</option>
+                            <option value="bakery">Bakery</option>
+                            <option value="bank">Bank</option>
+                            <option value="bar">Bar</option>
+                            <option value="beauty_salon">Beauty Salon</option>
+                            <option value="bicycle_store">Bicycle Store</option>
+                            <option value="book_store">Book Store</option>
+                            <option value="bowling_alley">Bowling Alley</option>
+                            <option value="bus_station">Bus Station</option>
+                            <option value="cafe">Cafe</option>
+                            <option value="campground">Campground</option>
+                            <option value="car_dealer">Car Dealer</option>
+                            <option value="car_rental">Car Rental</option>
+                            <option value="car_repair">Car Repair</option>
+                            <option value="car_wash">Car Wash</option>
+                            <option value="casino">Casino</option>
+                            <option value="cemetery">Cemetery</option>
+                            <option value="church">Church</option>
+                            <option value="city_hall">City Hall</option>
+                            <option value="clothing_store">Clothing Store</option>
+                            <option value="convenience_store">Convenience Store</option>
+                            <option value="courthouse">Courthouse</option>
+                            <option value="department_store">Department Store</option>
+                            <option value="doctor">Doctor</option>
+                            <option value="drugstore">Drugstore</option>
+                            <option value="electrician">Electrician</option>
+                            <option value="electronics_store">Electronics Store</option>
+                            <option value="embassy">Embassy</option>
+                            <option value="fire_station">Fire Station</option>
+                            <option value="florist">Florist</option>
+                            <option value="funeral_home">Funeral Home</option>
+                            <option value="furniture_store">Furniture Store</option>
+                            <option value="gas_station">Gas Station</option>
+                            <option value="hair_care">Hair Care</option>
+                            <option value="hardware_store">Hardware Store</option>
+                            <option value="hindu_temple">Hindu Temple</option>
+                            <option value="home_goods_store">Home Goods Store</option>
+                            <option value="hospital">Hospital</option>
+                            <option value="insurance_agency">Insurance Agency</option>
+                            <option value="jewelry_store">Jewelry Store</option>
+                            <option value="laundry">Laundry</option>
+                            <option value="lawyer">Lawyer</option>
+                            <option value="library">Library</option>
+                            <option value="light_rail_station">Light Rail Station</option>
+                            <option value="liquor_store">Liquor Store</option>
+                            <option value="local_government_office">Local Government Office</option>
+                            <option value="locksmith">Locksmith</option>
+                            <option value="lodging">Lodging</option>
+                            <option value="meal_delivery">Meal Delivery</option>
+                            <option value="meal_takeaway">Meal Takeaway</option>
+                            <option value="mosque">Mosque</option>
+                            <option value="movie_rental">Movie Rental</option>
+                            <option value="movie_theater">Movie Theater</option>
+                            <option value="moving_company">Moving Company</option>
+                            <option value="museum">Museum</option>
+                            <option value="night_club">Night Club</option>
+                            <option value="painter">Painter</option>
+                            <option value="park">Park</option>
+                            <option value="parking">Parking</option>
+                            <option value="pet_store">Pet Store</option>
+                            <option value="pharmacy">Pharmacy</option>
+                            <option value="physiotherapist">Physiotherapist</option>
+                            <option value="plumber">Plumber</option>
+                            <option value="police">Police</option>
+                            <option value="post_office">Post Office</option>
+                            <option value="primary_school">Primary School</option>
+                            <option value="real_estate_agency">Real Estate Agency</option>
+                            <option value="roofing_contractor">Roofing Contractor</option>
+                            <option value="rv_park">RV Park</option>
+                            <option value="school">School</option>
+                            <option value="secondary_school">Secondary School</option>
+                            <option value="shoe_store">Shoe Store</option>
+                            <option value="shopping_mall">Shopping Mall</option>
+                            <option value="spa">Spa</option>
+                            <option value="stadium">Stadium</option>
+                            <option value="storage">Storage</option>
+                            <option value="store">Store</option>
+                            <option value="subway_station">Subway Station</option>
+                            <option value="supermarket">Supermarket</option>
+                            <option value="synagogue">Synagogue</option>
+                            <option value="taxi_stand">Taxi Stand</option>
+                            <option value="train_station">Train Station</option>
+                            <option value="transit_station">Transit Station</option>
+                            <option value="travel_agency">Travel Agency</option>
+                            <option value="university">University</option>
+                            <option value="veterinary_care">Veterinary Care</option>
+                            <option value="zoo">Zoo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="flex: 1;">
+                        <label>Keyword / Phrase</label>
+                        <input type="text" id="phrase" placeholder="e.g. cheap, top rated...">
+                    </div>
+                </div>
+
+                <div style="border-top: 1px solid rgba(255,255,255,0.1); margin: 2rem 0;"></div>
+
+                <div class="form-group">
+                    <label>Select Search Area (Drag & Zoom)</label>
+                    <div id="map"></div>
+                    <div class="text-xs text-muted" style="margin-top: 0.5rem; text-align: center;">
+                        <span id="map-status">Center: -, Zoom: -</span>
+                    </div>
+                </div>
+
+                <button type="submit" id="search-btn" class="btn btn-primary" style="margin-top: 1rem;">
+                    Start Scraping Area
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <script src="app.js"></script>
+    <script>
+        initSearchPage();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Lead Gen - Import</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <div class="container">
+        <div class="glass-card" style="max-width: 500px; margin: 4rem auto; text-align: center;">
+            <h2 class="mb-4" style="font-size: 1.5rem; font-weight: 700;">Import CSV</h2>
+            <p class="text-muted mb-8">Upload a CSV file containing leads to populate the database.</p>
+
+            <form id="import-form">
+                <div class="form-group"
+                    style="padding: 2rem; border: 2px dashed #334155; border-radius: 1rem; margin-bottom: 2rem;">
+                    <input type="file" id="csv-file" accept=".csv"
+                        style="background: transparent; border: none; text-align: center;">
+                </div>
+
+                <button type="submit" id="import-btn" class="btn btn-primary">
+                    Upload CSV
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        initImportPage();
+    </script>
+</body>
+
+</html>
