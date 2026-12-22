@@ -1,55 +1,43 @@
-# Universal Lead Generator (Map-Based)
+# LeadGenMAP
 
-A powerful lead generation tool that scrapes business contact information from Google Maps using the Serper API. Features an interactive map for precise area targeting and a comprehensive list of business types.
+Find businesses in an area by moving a map. Pick a type of business, frame the area you want, and get a list with names, addresses, phone numbers, websites and ratings.
 
-![Map Interface](map.png)
+![Search form with a dark map of northern Tunisia](map.png)
 
-## Features
+## What it does
 
-*   **Interactive Map Search**: Drag and zoom to select your target area.
-*   **Comprehensive Place Types**: Search for Restaurants, Gyms, Dentists, Lawyers, and more.
-*   **Lead Management**: View results in a clean dashboard.
-*   **CSV Export/Import**: Easily manage your lead data.
-*   **Containerized**: Run with Docker or locally with Python.
+- Searches Google Maps results through the [Serper](https://serper.dev) API, for the area shown on the map.
+- Takes a business type and an optional keyword, such as "accountant" and "tax".
+- Saves the results so you can give each lead a status and a note.
+- Imports and exports CSV.
 
-## Setup
+## Built with
 
-### Prerequisites
+FastAPI, SQLite, Leaflet, plain HTML, CSS and JavaScript, Docker.
 
-*   Python 3.10+
-*   Serper API Key (Get one at [serper.dev](https://serper.dev))
+## Run it
 
-### Installation
+You need Python 3.10 or newer and a Serper API key.
 
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/RideneFiras/LeadGenMAP.git
-    cd LeadGenMAP
-    ```
+```bash
+git clone https://github.com/RideneFiras/LeadGenMAP.git
+cd LeadGenMAP
+```
 
-2.  Create a `.env` file in the root directory:
-    ```bash
-    cp .env.example .env
-    # Edit .env and add your SERPER_API_KEY
-    ```
+Create a `.env` file with your key:
 
-3.  Run the application:
-    ```bash
-    make run
-    ```
-    Or with Docker:
-    ```bash
-    make up
-    ```
+```
+SERPER_API_KEY=your_key
+```
 
-4.  Open your browser at `http://localhost:8000`.
+Then start it with Docker (`make up`), or with Python:
 
-## Usage
+```bash
+pip install -r backend/requirements.txt
+make run
+```
 
-1.  Select a "Target Type" (e.g., Accountant).
-2.  (Optional) Enter a keyword (e.g., "Tax").
-3.  Drag the map to the area you want to search.
-4.  Click "Start Scraping Area".
+Open http://localhost:8000.
 
 ## License
 
